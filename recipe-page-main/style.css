@@ -1,0 +1,169 @@
+
+@font-face {
+  font-family: "Young Serif";
+  src: url("./assets/fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/outfit/Outfit-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 700;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+ min-height: 100vh;
+ margin: 0;
+  display: grid;
+ 
+  justify-items: center;
+  background-color: hsl(30, 54%, 90%);
+  color: hsl(30, 10%, 34%);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.RecipePage {
+  width: min(100%, 736px);
+  margin: 123px 0;
+  padding: 40px;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 24px;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: hsl(14, 45%, 36%);
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  line-height: 1;
+}
+
+h1 {
+  margin-top: 40px;
+  color: hsl(24, 5%, 18%);
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+p {
+  margin: 24px 0 0;
+}
+
+.Preparation {
+  margin-top: 32px;
+  padding: 24px 28px;
+  background-color: hsl(330, 100%, 98%);
+  border-radius: 12px;
+}
+
+.Preparation h3 {
+  margin: 0 0 16px;
+  color: hsl(332, 51%, 32%);
+  font-size: 20px;
+  line-height: 1;
+}
+
+section {
+  margin-top: 32px;
+  padding-top: 32px;
+   border-top: 1px solid hsl(30, 18%, 87%); 
+}
+
+.Ingredients {
+  border-top: 0;
+}
+
+ul,
+ol {
+  margin: 24px 0 0;
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+  padding-left: 16px;
+}
+
+li::marker {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+
+.Preparation ul {
+  margin-top: 0;
+}
+
+.Preparation li::marker {
+  color: hsl(332, 51%, 32%);
+}
+
+strong,
+b {
+  color: hsl(30, 10%, 34%);
+  font-weight: 700;
+}
+
+.Nutrition table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+}
+
+.Nutrition td {
+  padding: 12px 32px;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.Nutrition tr:last-child td {
+  border-bottom: 0;
+}
+
+.Nutrition td:last-child {
+  color: hsl(14, 45%, 36%);
+  font-weight: 700;
+}
+
+.attribution {
+  margin-bottom: 24px;
+  font-size: 0.6875rem;  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+@media (max-width: 760px) {
+  .RecipePage {
+    width: 100%;
+   margin: 0;
+    padding: 0 32px 40px;
+    border-radius: 0;
+  }
+
+  img {
+    width: calc(100% + 64px);
+    max-width: none;
+    margin-left: -32px;
+    border-radius: 0;
+  }
+
+  h1 {
+    margin-top: 40px;
+    font-size: 36px;
+  }
+}
